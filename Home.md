@@ -8,13 +8,13 @@ A forma de trabalho será através dos quatro passos abaixo.
 
 Sempre dar o pull antes de começar.
 
-**Comando:**
+### Comando:
 
 `$ git pull origin master`
 
 ## 2) Sempre fazer a build local
 
-**Comando:**
+### Comando:
 
 `$ rake`
 
@@ -23,7 +23,13 @@ Isso roda todos os testes. Só commitar depois de rodar todos os testes localmen
 
 ## 3) git commit
 
-**Comandos:**
+### Comandos:
+
+#### Verificar arquivos novos ou modificados:
+
+`$ git status`
+
+#### Adicionando arquivos para a área de commit:
 
 `$ git add <arquivos>`
 
@@ -31,15 +37,21 @@ ou
 
 `$ git add .` (inclui todos os arquivos modificados ou novos)
 
-Exemplo:
+**Exemplo:**
 
 `$ git add /spec/features/model/`
 (adicionou a pasta model para o "commit")
+
+#### Comandos para o commit:
 
 `$ git commit`
 Abre uma tela nova para que o título.
 
 `git commit -a -m "Título do commit"` (um comando só para adicionar tudo que é novo ou modificado e o título do commit).
+
+**Resumindo:**
+
+Primeiro você adiciona os arquivos para a área de commit (staged area), depois usa o comando para o commit.
 
 ### Regras a seguir:
 
